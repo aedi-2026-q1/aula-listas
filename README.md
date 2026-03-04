@@ -14,25 +14,57 @@ linked_list_classic/
 ├── Makefile         # Configuração de build
 └── build/
     └── main         # Executável compilado
+
+doubly_circular_list_sentinel/
+├── element.h        # Definição do tipo de elemento
+├── element.c        # Implementação de operações do elemento
+├── doubly_circular_list_sentinel.h  # Interface da lista duplamente circular
+├── doubly_circular_list_sentinel.c  # Implementação com nó sentinela
+├── main.c           # Programa de demonstração
+├── Makefile         # Configuração de build
+└── build/
+    └── main         # Executável compilado
 ```
 
-## Compilação
+## Projetos
 
+### 1. linked_list_classic
+Implementação clássica de uma lista ligada simples.
+
+**Compilação:**
 ```bash
 cd linked_list_classic
 make
 ```
 
 Ou manualmente:
-
 ```bash
 clang -Wall -pedantic -o build/main *.c
 ```
 
-## Execução
-
+**Execução:**
 ```bash
 cd linked_list_classic
+./build/main
+```
+
+### 2. doubly_circular_list_sentinel
+Implementação de uma lista duplamente circular com nó sentinela. Esta abordagem elimina casos especiais ao usar um nó sentinela para marcar o início/fim da lista.
+
+**Compilação:**
+```bash
+cd doubly_circular_list_sentinel
+make
+```
+
+Ou manualmente:
+```bash
+clang -Wall -pedantic -o build/main *.c
+```
+
+**Execução:**
+```bash
+cd doubly_circular_list_sentinel
 ./build/main
 ```
 
