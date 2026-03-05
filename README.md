@@ -24,6 +24,16 @@ doubly_circular_list_sentinel/
 ├── Makefile         # Configuração de build
 └── build/
     └── main         # Executável compilado
+
+linked_list_last_pointer/
+├── element.h        # Definição do tipo de elemento
+├── element.c        # Implementação de operações do elemento
+├── linked_list.h    # Interface da lista ligada com ponteiro para o último nó
+├── linked_list.c    # Implementação da lista ligada
+├── main.c           # Programa de demonstração
+├── Makefile         # Configuração de build
+└── build/
+    └── main         # Executável compilado
 ```
 
 ## Projetos
@@ -65,6 +75,26 @@ clang -Wall -pedantic -o build/main *.c
 **Execução:**
 ```bash
 cd doubly_circular_list_sentinel
+./build/main
+```
+
+### 3. linked_list_last_pointer
+Implementação de uma lista ligada simples com ponteiro para o último nó (`last`), otimizando inserções no fim da lista.
+
+**Compilação:**
+```bash
+cd linked_list_last_pointer
+make
+```
+
+Ou manualmente:
+```bash
+clang -Wall -pedantic -o build/main *.c
+```
+
+**Execução:**
+```bash
+cd linked_list_last_pointer
 ./build/main
 ```
 
